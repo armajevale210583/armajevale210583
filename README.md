@@ -17,7 +17,7 @@ I don't ship code to production—I use GitHub to **better understand the real w
 #### 📬 Get in Touch
 - **Email:** arturo.vazquez@armajevale.com
 - **Web:** [armajevale.com](https://armajevale.com)
-- **LinkedIn:** *(add your URL here)*
+- **LinkedIn:** *(https://www.linkedin.com/in/armajevaleupdated/)*
 <!--
 **armajevale210583/armajevale210583** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
